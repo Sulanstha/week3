@@ -1,0 +1,16 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "sulan",
+      "year": 2016,
+      "genre": "Crime"
+    },
+    {
+      "id": "7bd6",
+      "title": "sulan",
+      "genre": "romantic",
+      "year": 2026
+    }
+  ]
+}
